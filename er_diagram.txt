@@ -1,0 +1,22 @@
+Activity 3: Describe ER
+
+Describe a scenario in one or two paragraphs in short the below ER and answer the following question based on your understanding 
+and your own words and answer below questions:
+
+This ER diagram represents a university or college system that manages students, enrollments, lectures, lecturers, and subjects. 
+A student can enroll in a course or lecture, and the Enrollment entity stores information such as the student code, date of enrollment, 
+course name, and CC#.
+
+Q. Add more one/ two attributes for any of the entities?
+
+I would add Phone_number and Email attributes to the Student identity.
+
+Q. Write the type of relationship between the entities and describe it.
+
+Enrolls:
+
+The Enrolls relationship connects Student, Enrollment, and Lecture. It represents the process of a student enrolling in a lecture or course.
+
+Lectures:
+
+The Lectures relationship connects Lecturer, Lecture, and Subjects. It represents that a lecturer teaches or delivers a particular lecture for a specific subject.
